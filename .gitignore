@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# Env
+.env
+backend/.env
+frontend/.env.local
+
+# Sessions (sensitive!)
+backend/sessions/
+*.session
+
+# Node
+node_modules/
+.next/
+frontend/.next/
+out/
+
+# DB
+*.db
+*.sqlite3
+
+# Docker volumes
+pgdata/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Certs
+infra/nginx/certs/
